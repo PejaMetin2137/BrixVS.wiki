@@ -17,7 +17,7 @@
 
 ---
 
-## 📑 Spis treści
+## Spis treści
 
 - [[O projekcie](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-o-projekcie)](#-o-projekcie)
 - [[Problem i cel](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-problem-i-cel)](#-problem-i-cel)
@@ -32,7 +32,7 @@
 
 ---
 
-## 🎯 O projekcie
+## O projekcie
 
 **Brix V&S** (*Value & Sell*) to aplikacja webowa pełniąca rolę marketplace'u dla kolekcjonerów LEGO Star Wars, rozbudowana o **autorski algorytm wyceny** używanych i nowych zestawów oraz minifigurek.
 
@@ -43,64 +43,64 @@ Wycena używanych przedmiotów kolekcjonerskich jest dziś procesem żmudnym —
 
 ---
 
-## ❓ Problem i cel
+## Problem i cel
 
 | | |
 |---|---|
-| **🔬 Problem badawczy** | Czy zautomatyzowany algorytm, bazujący na danych transakcyjnych z ostatnich 6 miesięcy i słowniku deprecjacji stanu, generuje precyzyjne i akceptowalne rynkowo wyceny? |
-| **🎯 Cel** | Zaprojektowanie, implementacja i weryfikacja aplikacji marketplace z algorytmem wyceny zestawów i minifigurek LEGO Star Wars. |
-| **📏 Weryfikacja** | Porównanie wycen algorytmu z wyceną manualną na próbie rzeczywistych obiektów kolekcjonerskich. |
+| ** Problem badawczy** | Czy zautomatyzowany algorytm, bazujący na danych transakcyjnych z ostatnich 6 miesięcy i słowniku deprecjacji stanu, generuje precyzyjne i akceptowalne rynkowo wyceny? |
+| ** Cel** | Zaprojektowanie, implementacja i weryfikacja aplikacji marketplace z algorytmem wyceny zestawów i minifigurek LEGO Star Wars. |
+| ** Weryfikacja** | Porównanie wycen algorytmu z wyceną manualną na próbie rzeczywistych obiektów kolekcjonerskich. |
 
 ---
 
-## 🧮 Jak działa wycena
+## Jak działa wycena
 
 ```mermaid
 flowchart LR
-    A[📦 Przedmiot<br/>numer zestawu / figurki] --> B[🌐 Dane rynkowe<br/>BrickLink · 6 mies.]
-    B --> C[💰 Cena bazowa<br/>średnia transakcyjna]
-    A --> D[🔍 Ocena stanu<br/>wady · braki · kompletność]
-    D --> E[📉 Słownik deprecjacji<br/>kary procentowe]
-    C --> F{⚙️ Algorytm<br/>korekty}
+    A[Przedmiot<br/>numer zestawu / figurki] --> B[Dane rynkowe<br/>BrickLink · 6 mies.]
+    B --> C[Cena bazowa<br/>średnia transakcyjna]
+    A --> D[Ocena stanu<br/>wady · braki · kompletność]
+    D --> E[Słownik deprecjacji<br/>kary procentowe]
+    C --> F{Algorytm<br/>korekty}
     E --> F
-    F --> G[✅ Wycena końcowa]
-    G --> H[🛒 Ogłoszenie<br/>w marketplace]
+    F --> G[Wycena końcowa]
+    G --> H[Ogłoszenie<br/>w marketplace]
 ```
 
 ### Czynniki korygujące wartość
 
 | Kategoria | Przykłady | Charakter korekty |
 |---|---|---|
-| 🧩 **Kompletność** | brakujące elementy, brak minifigurki | kara procentowa |
-| 🩹 **Uszkodzenia** | rysy, przebarwienia, pęknięcia, starte nadruki | kara wg słownika wad |
-| 📦 **Pudełko** | brak / zniszczone pudełko | **zależna od roku wydania** — im starszy zestaw, tym wyższa kara |
-| 📖 **Instrukcja** | brak / uszkodzona instrukcja | **zależna od roku wydania** |
+| **Kompletność** | brakujące elementy, brak minifigurki | kara procentowa |
+| **Uszkodzenia** | rysy, przebarwienia, pęknięcia, starte nadruki | kara wg słownika wad |
+| **Pudełko** | brak / zniszczone pudełko | **zależna od roku wydania** — im starszy zestaw, tym wyższa kara |
+| **Instrukcja** | brak / uszkodzona instrukcja | **zależna od roku wydania** |
 
 > [!TIP]
 > Wysokość kar wiekowych (pudełko, instrukcja) wyznaczana jest na podstawie danych rynkowych z BrickLink — porównania cen egzemplarzy kompletnych i niekompletnych z różnych roczników.
 
 ---
 
-## 🏗️ Architektura
+## Architektura
 
 ```mermaid
 flowchart TB
-    subgraph Client["🖥️ Klient"]
+    subgraph Client["Klient"]
         UI[Frontend / Swagger UI]
     end
 
-    subgraph Backend["⚙️ Backend · FastAPI"]
+    subgraph Backend["Backend · FastAPI"]
         API[REST API]
         ALG[Moduł wyceny]
         ETL[Import danych ETL]
     end
 
-    subgraph Docker["🐳 Docker Compose"]
+    subgraph Docker["Docker Compose"]
         DB[(PostgreSQL 15<br/>lego_db)]
         CACHE[(Redis 7<br/>cache)]
     end
 
-    EXT[🌐 BrickLink]
+    EXT[BrickLink]
 
     UI <--> API
     API --> ALG
@@ -112,7 +112,7 @@ flowchart TB
 
 ---
 
-## 🛠️ Stos technologiczny
+## Stos technologiczny
 
 | Warstwa | Technologia | Rola |
 |---|---|---|
@@ -125,7 +125,7 @@ flowchart TB
 
 ---
 
-## 🗄️ Model danych
+## Model danych
 
 ```mermaid
 erDiagram
@@ -156,7 +156,7 @@ Dane początkowe ładowane są skryptem `data_import.py` z plików CSV (UTF-8, s
 
 ---
 
-## 🚀 Szybki start
+## Szybki start
 
 <details>
 <summary><b>1. Sklonuj repozytorium</b></summary>
@@ -211,7 +211,7 @@ uvicorn main:app --reload
 
 ---
 
-## 📂 Struktura repozytorium
+## Struktura repozytorium
 
 ```
 brix_V-S/
@@ -228,7 +228,7 @@ brix_V-S/
 
 ---
 
-## 🗺️ Roadmapa
+## Roadmapa
 
 - [x] Modele danych i połączenie z bazą (SQLAlchemy + PostgreSQL)
 - [x] Środowisko Docker (PostgreSQL, Redis)
@@ -241,11 +241,11 @@ brix_V-S/
 - [ ] Cache cen w Redis
 - [ ] Testy: wycena algorytmiczna vs wycena manualna
 - [ ] Frontend
-- [ ] 🔮 *Kierunek rozwoju:* rozpoznawanie wad ze zdjęć (Computer Vision)
+- [ ] *Kierunek rozwoju:* rozpoznawanie wad ze zdjęć (Computer Vision)
 
 ---
 
-## 👤 Autor
+## Autor
 
 | | |
 |---|---|
