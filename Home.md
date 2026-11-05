@@ -19,16 +19,16 @@
 
 ## Spis treści
 
-- [O projekcie]
-- [Problem i cel]
-- [Jak działa wycena]
-- [Architektura]
-- [Stos technologiczny]
-- [Model danych]
-- [Szybki start]
-- [Struktura repozytorium]
-- [Roadmapa]
-- [Autor]
+- [O projekcie](#-o-projekcie)
+- [Problem i cel](#-problem-i-cel)
+- [Jak działa wycena](#-jak-działa-wycena)
+- [Architektura](#-architektura)
+- [Stos technologiczny](#-stos-technologiczny)
+- [Model danych](#-model-danych)
+- [Szybki start](#-szybki-start)
+- [Struktura repozytorium](#-struktura-repozytorium)
+- [Roadmapa](#-roadmapa)
+- [Autor](#-autor)
 
 ---
 
