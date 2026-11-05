@@ -19,16 +19,16 @@
 
 ## Spis treści
 
-- [[O projekcie](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-o-projekcie)](#-o-projekcie)
-- [[Problem i cel](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-problem-i-cel)](#-problem-i-cel)
-- [[Jak działa wycena](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-jak-dzia%C5%82a-wycena)](#-jak-działa-wycena)
-- [[Architektura](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-architektura)](#-architektura)
-- [[Stos technologiczny](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-stos-technologiczny)](#-stos-technologiczny)
-- [[Model danych](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-model-danych)](#-model-danych)
-- [[Szybki start](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-szybki-start)](#-szybki-start)
-- [[Struktura repozytorium](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-struktura-repozytorium)](#-struktura-repozytorium)
-- [[Roadmapa](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-roadmapa)](#-roadmapa)
-- [[Autor](https://claude.ai/chat/f769064c-554b-4c39-891c-004e807decf6#-autor)](#-autor)
+- [O projekcie]
+- [Problem i cel]
+- [Jak działa wycena]
+- [Architektura]
+- [Stos technologiczny]
+- [Model danych]
+- [Szybki start]
+- [Struktura repozytorium]
+- [Roadmapa]
+- [Autor]
 
 ---
 
